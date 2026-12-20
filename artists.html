@@ -1,0 +1,663 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shop by Artist — TEPHRA APPAREL</title>
+  <meta name="description" content="Shop Tephra Apparel by artist: meet the Drop 01 collaborators Julie, Makayla, Leila and Paola, plus Tephra Rituals Originals, and see each artist's garments.">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+<style>.artist-photo{aspect-ratio:4/5}.artist-photo img{object-position:center top}</style>
+</head>
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+    <!-- Announcement Bar -->
+    <div class="bg-surface-dark text-on-surface-dark border-b border-surface-dark-elevated px-gutter-md py-gutter-sm text-center">
+      <p class="font-mono text-mono-sm uppercase tracking-wider" data-design-text-token="mono-sm">
+        DROP 01: SAMOA &amp; FIJI — NOW LIVE • PRINTED ON DEMAND, SHIPPED WORLDWIDE
+      </p>
+    </div>
+
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-strong">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Wordmark -->
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-2 focus-visible:outline-primary">
+          <svg width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true" class="text-on-surface">
+            <path d="M14 2L26 22H18L15 11L11 22H2L14 2Z" fill="currentColor"></path>
+            <path d="M14 2L17 9L14 14L11 9L14 2Z" fill="currentColor" opacity="0.35"></path>
+          </svg>
+          <span class="font-display text-title-lg uppercase tracking-tight text-on-surface" data-design-text-token="title-lg">TEPHRA</span>
+        </a>
+
+        <!-- Centered Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="index.html#featured-drops" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Shop All</a>
+          <a href="index.html#collection-samoa" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Samoa</a>
+          <a href="index.html#collection-fiji" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Fiji</a>
+          <div class="relative" id="artist-dropdown-wrapper">
+            <button id="artist-dropdown-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="artist-dropdown-menu" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-on-surface underline underline-offset-4 hover:text-on-surface-muted transition-colors duration-state-change focus-visible:outline-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm">Shop by Artist</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="artist-dropdown-menu" role="menu" aria-labelledby="artist-dropdown-btn" hidden class="absolute left-0 top-full mt-2 w-48 bg-surface border border-outline-strong rounded-none z-40 flex flex-col">
+              <button type="button" role="menuitem" data-artist-filter="julie" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Julie</button>
+              <button type="button" role="menuitem" data-artist-filter="makayla" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Makayla</button>
+              <button type="button" role="menuitem" data-artist-filter="leila" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Leila</button>
+              <button type="button" role="menuitem" data-artist-filter="paola" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Paola</button>
+              <button type="button" role="menuitem" data-artist-filter="originals" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container transition-colors duration-state-change" data-design-text-token="label-sm">Tephra Rituals Originals</button>
+            </div>
+          </div>
+          <a href="index.html#artwork-spotlight" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">About</a>
+          <a href="index.html#island-roadmap" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Upcoming Islands</a>
+        </nav>
+
+        <!-- Right Utility Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- Mobile menu button (below md) -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true" data-menu-icon>menu</span>
+        </button>
+          <!-- COMPONENT: button-icon -->
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search store" aria-expanded="false" aria-controls="search-bar-drawer" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none transition-colors duration-state-change ease-state-change hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <!-- PRINTIFY LINK PLACEHOLDER: bag icon links to the Printify store; replace href="#printify-store-link" with the real store URL -->
+          <a id="cart-toggle-btn" href="#printify-store-link" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shop on Printify" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none transition-colors duration-state-change ease-state-change hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Mobile menu panel (shown below md) -->
+      <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline-strong bg-surface max-h-[calc(100vh-4rem)] overflow-y-auto">
+      <ul class="flex flex-col">
+        <li class="border-b border-outline"><a href="index.html#featured-drops" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Shop All</a></li>
+        <li class="border-b border-outline"><a href="index.html#collection-samoa" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Samoa</a></li>
+        <li class="border-b border-outline"><a href="index.html#collection-fiji" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Fiji</a></li>
+        <li class="border-b border-outline"><a href="artists.html" aria-current="page" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Shop by Artist</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-julie" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Julie</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-makayla" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Makayla</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-leila" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Leila</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-paola" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Paola</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-originals" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Tephra Rituals Originals</a></li>
+        <li class="border-b border-outline"><a href="index.html#artwork-spotlight" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">About</a></li>
+        <li class="border-b border-outline"><a href="index.html#island-roadmap" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Upcoming Islands</a></li>
+      </ul>
+      </nav>
+
+      <!-- Collapsible Search Bar -->
+      <div id="search-bar-drawer" hidden class="border-t border-outline bg-surface-container px-gutter-md lg:px-page-margin py-gutter-md">
+        <div class="max-w-7xl mx-auto flex items-center gap-gutter-sm">
+          <label for="store-search-input" class="sr-only">Search artists and garments</label>
+          <input id="store-search-input" type="search" placeholder="Search Julie, Makayla, Leila, Paola, or garment..." class="w-full bg-surface text-on-surface border border-outline-strong px-4 py-2.5 rounded-none font-body text-body-md placeholder:text-on-surface-muted focus:outline-none focus:ring-2 focus:ring-primary">
+          <button id="search-close-btn" type="button" class="px-4 py-2.5 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none" data-design-text-token="label-sm">Close</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Page Header Band -->
+      <section class="bg-surface-dark text-on-surface-dark border-b border-outline-strong">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section flex flex-col gap-gutter-md">
+          <span class="font-mono text-mono-sm uppercase text-on-dark-muted tracking-widest" data-design-text-token="mono-sm">
+            DROP 01 • PASIFIKA PRINTMAKERS &amp; ILLUSTRATORS
+          </span>
+          <h1 class="font-display text-display-xl-mobile lg:text-display-xl uppercase text-on-surface-dark text-balance" data-design-text-token="display-xl">
+            SHOP BY ARTIST.
+          </h1>
+          <p class="font-body text-body-lg text-on-dark-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+            Four Pacific Island artists translating siapo, masi, and volcanic geology into original monochrome woodblock streetwear.
+          </p>
+        </div>
+
+        <!-- Sawtooth Tatau/Masi Geometric Divider -->
+        <div class="w-full overflow-hidden bg-surface-dark leading-none" aria-hidden="true">
+          <svg viewBox="0 0 1200 24" preserveAspectRatio="none" class="w-full h-5 block text-surface fill-current">
+            <polygon points="0,24 20,0 40,24 60,0 80,24 100,0 120,24 140,0 160,24 180,0 200,24 220,0 240,24 260,0 280,24 300,0 320,24 340,0 360,24 380,0 400,24 420,0 440,24 460,0 480,24 500,0 520,24 540,0 560,24 580,0 600,24 620,0 640,24 660,0 680,24 700,0 720,24 740,0 760,24 780,0 800,24 820,0 840,24 860,0 880,24 900,0 920,24 940,0 960,24 980,0 1000,24 1020,0 1040,24 1060,0 1080,24 1100,0 1120,24 1140,0 1160,24 1180,0 1200,24"></polygon>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Artist Filter Bar & Roster Grid -->
+      <section class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl border-b border-outline-strong pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">ARTIST ROSTER</span>
+            <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">
+              DROP 01 COLLABORATORS
+            </h2>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Filter by artist" class="flex flex-wrap items-center gap-gutter-sm">
+              <button role="tab" type="button" data-artist-tab="all" aria-selected="true" tabindex="0" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-primary text-on-primary rounded-none uppercase transition-colors duration-state-change">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">All Artists</span>
+              </button>
+              <button role="tab" type="button" data-artist-tab="julie" aria-selected="false" tabindex="-1" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Julie</span>
+              </button>
+              <button role="tab" type="button" data-artist-tab="makayla" aria-selected="false" tabindex="-1" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Makayla</span>
+              </button>
+              <button role="tab" type="button" data-artist-tab="leila" aria-selected="false" tabindex="-1" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Leila</span>
+              </button>
+              <button role="tab" type="button" data-artist-tab="paola" aria-selected="false" tabindex="-1" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Paola</span>
+              </button>
+              <button role="tab" type="button" data-artist-tab="originals" aria-selected="false" tabindex="-1" class="artist-filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Tephra Rituals Originals</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 2x2 Artist Editorial Roster -->
+        <div id="artist-roster-grid" class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+
+          <!-- Artist 1: Julie -->
+          <!-- COMPONENT: card-action -->
+          <article id="artist-julie" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-artist="julie" class="artist-card bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="artist-photo w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/artist-julie.jpg" alt="Julie, Samoan illustrator and woodblock printmaker" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">SAMOA • SIAPO &amp; BOTANICAL</span>
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted tabular-nums" data-design-text-token="mono-sm">1 PIECE</span>
+                </div>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">JULIE</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Linocut printmaker blending symmetrical Samoan siapo borders, hibiscus florals, Pacific ferns, and twin-cat storytelling.
+              </p>
+              <footer>
+                <button type="button" data-select-artist="julie" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Julie</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Artist 2: Makayla -->
+          <!-- COMPONENT: card-action -->
+          <article id="artist-makayla" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-artist="makayla" class="artist-card bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="artist-photo w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/artist-makayla.jpg" alt="Makayla, Samoan geometric streetwear designer" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">SAMOA • VOLCANIC TATAU</span>
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted tabular-nums" data-design-text-token="mono-sm">1 PIECE</span>
+                </div>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">MAKAYLA</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Focuses on sharp basalt ridge silhouettes, minimalist volcanic crests, and architectural tatau linework on heavyweight fleece.
+              </p>
+              <footer>
+                <button type="button" data-select-artist="makayla" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Makayla</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Artist 3: Leila -->
+          <!-- COMPONENT: card-action -->
+          <article id="artist-leila" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-artist="leila" class="artist-card bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="artist-photo w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/artist-leila.jpg" alt="Leila, Samoan textile artist and graphic designer" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">SAMOA • MASI &amp; OCEAN</span>
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted tabular-nums" data-design-text-token="mono-sm">1 PIECE</span>
+                </div>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">LEILA</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Translates Pacific masi barkcloth grids and coastal wave bands into high-contrast bone-white and ink compositions.
+              </p>
+              <footer>
+                <button type="button" data-select-artist="leila" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Leila</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Artist 4: Paola -->
+          <!-- COMPONENT: card-action -->
+          <article id="artist-paola" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-artist="paola" class="artist-card bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="artist-photo w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/artist-paola.jpg" alt="Paola, Fijian male printmaker and emblem designer" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">FIJI • REEF &amp; EMBLEM</span>
+                  <span class="font-mono text-mono-sm uppercase text-on-dark-muted tabular-nums" data-design-text-token="mono-sm">1 PIECE</span>
+                </div>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">PAOLA</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Crafts circular sun, reef, and geometric border emblems designed for deep basalt fleece and everyday coastal wear.
+              </p>
+              <footer>
+                <button type="button" data-select-artist="paola" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Paola</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+        </div>
+
+        <!-- Tephra Rituals Originals Artwork Spotlight -->
+        <article id="artist-originals" data-component-id="card-action" data-component-type="card" data-component-variant="action" data-artist="originals" class="artist-card mt-gutter-lg bg-surface border border-outline-strong rounded-none grid grid-cols-1 lg:grid-cols-12 items-stretch overflow-hidden">
+          <div class="lg:col-span-5 aspect-square lg:aspect-auto bg-surface-container border-b lg:border-b-0 lg:border-r border-outline-strong overflow-hidden">
+            <img src="assets/placeholder-originals-artwork.svg" alt="Tephra Rituals Originals volcanic peak and siapo-masi woodblock print artwork" class="w-full h-full object-cover">
+          </div>
+          <div class="lg:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-sm">
+              <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">HOUSE STUDIO • ORIGINAL WOODBLOCK</span>
+              <h3 class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface text-balance" data-design-text-token="headline-lg">
+                TEPHRA RITUALS ORIGINALS
+              </h3>
+              <p class="font-body text-body-lg text-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                In-house volcanic linocut artwork uniting erupting basalt peaks, Samoan sawtooth tatau borders, Fijian masi grids, and hibiscus florals into foundational Tephra Rituals prints.
+              </p>
+            </div>
+            <div class="flex flex-wrap items-center gap-gutter-md">
+              <button type="button" data-select-artist="originals" class="inline-flex items-center justify-center bg-primary text-on-primary border border-outline-strong px-6 py-3 rounded-none uppercase transition-colors duration-state-change hover:bg-secondary">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">View Originals Edition</span>
+              </button>
+              <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">ARCHIVAL BLOCK PRINT • DROP 01</span>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- Artist Pieces Grid -->
+      <section id="artist-garments" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pb-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-outline-strong pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">EDITION PIECES</span>
+            <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">
+              GARMENTS BY ARTIST
+            </h2>
+          </div>
+          <span id="artist-active-label" class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">SHOWING: ALL ARTISTS (5)</span>
+        </div>
+
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Product 1: Julie -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-artist="julie" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-savaii-twin-cat-tee.svg" alt="Savaiʻi Twin-Cat Panel Tee by Julie" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">BY JULIE</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$38</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Savaiʻi Twin-Cat Panel Tee</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Samoa • Heavyweight oversized cotton tee with full symmetrical woodblock back print.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 2: Makayla -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-artist="makayla" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-volcanic-crest-hoodie.svg" alt="Volcanic Crest Tatau Hoodie by Makayla" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">BY MAKAYLA</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$62</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Volcanic Crest Tatau Hoodie</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Samoa • Heavyweight black pullover hoodie with minimalist volcanic crest and geometric back print.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 3: Leila -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-artist="leila" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-masi-grid-wave-tee.svg" alt="Masi Grid Wave Tee by Leila" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">BY LEILA</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$38</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Masi Grid Wave Tee</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Samoa • Off-white heavyweight tee with sharp black Fijian masi-inspired geometric wave band print.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 4: Paola -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-artist="paola" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-viti-reef-sun-crewneck.svg" alt="Viti Reef &amp; Sun Crewneck by Paola" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">BY PAOLA</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$58</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Viti Reef &amp; Sun Crewneck</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Fiji • Deep charcoal crewneck sweatshirt featuring a circular sun, wave, and geometric emblem.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 5: Tephra Rituals Originals -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-artist="originals" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-originals-artwork.svg" alt="Tephra Rituals Originals Archival Woodblock Print" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">ORIGINALS</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$44</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Tephra Originals Block Print</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  House Studio • Volcanic peak and siapo-masi archival woodblock edition on heavyweight bone cotton.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- Multi-Island Artist Callout Strip -->
+      <section class="bg-surface-container border-y border-outline-strong">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl flex flex-col md:flex-row items-start md:items-center justify-between gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">UPCOMING ISLAND DROPS • TONGA • HAWAIʻI • TAHITI • AOTEAROA</span>
+            <h2 class="font-headline text-headline-md uppercase text-on-surface text-balance" data-design-text-token="headline-md">
+              PASIFIKA ARTISTS FOR DROP 02
+            </h2>
+          </div>
+          <!-- COMPONENT: button-secondary -->
+          <a href="index.html#island-roadmap" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-surface text-on-surface border border-outline-strong px-6 py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-primary hover:text-on-primary shrink-0">
+            <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Join Drop Alerts</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Dark Footer -->
+    <footer class="bg-surface-dark text-on-surface-dark px-gutter-md lg:px-page-margin py-section">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-surface-dark-elevated">
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="24" height="20" viewBox="0 0 28 24" fill="none" aria-hidden="true" class="text-on-surface-dark">
+              <path d="M14 2L26 22H18L15 11L11 22H2L14 2Z" fill="currentColor"></path>
+            </svg>
+            <span class="font-display text-title-lg uppercase text-on-surface-dark" data-design-text-token="title-lg">TEPHRA APPAREL</span>
+          </div>
+          <p class="font-body text-body-md text-on-dark-muted max-w-xs" data-design-text-token="body-md">
+            Pacific Island heritage streetwear rooted in volcanic geology and barkcloth block printing.
+          </p>
+          <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">
+            Printed to order to eliminate waste.
+          </span>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Shop</h3>
+          <a href="index.html#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Shop All</a>
+          <a href="index.html#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Tees</a>
+          <a href="index.html#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Hoodies &amp; Fleece</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Collections</h3>
+          <a href="index.html#collection-samoa" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Samoa (Siapo &amp; Tatau)</a>
+          <a href="index.html#collection-fiji" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Fiji (Masi &amp; Ocean)</a>
+          <a href="index.html#island-roadmap" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Upcoming Islands</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Support &amp; Shipping</h3>
+          <a href="index.html#island-roadmap" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Worldwide Shipping</a>
+          <a href="index.html#artwork-spotlight" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Garment Care &amp; Print</a>
+          <a href="privacy.html" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Privacy Policy</a>
+          <a href="terms.html" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Terms of Service</a>
+          <!-- CONTACT PLACEHOLDER: replace [TEPHRA GMAIL ADDRESS] with the real Tephra Gmail address -->
+          <a href="mailto:[TEPHRA GMAIL ADDRESS]" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted break-all">Contact: [TEPHRA GMAIL ADDRESS]</a>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-on-dark-muted" data-design-text-token="mono-sm">© 2026 TEPHRA APPAREL • TEPHRA RITUALS</span>
+        <!-- SOCIAL LINKS REMOVED: Instagram, TikTok and Journal pointed nowhere. Add real profile URLs here when they exist:
+        <div class="flex items-center gap-gutter-lg">
+          <a href="[INSTAGRAM URL]">Instagram</a>
+          <a href="[TIKTOK URL]">TikTok</a>
+        </div> -->
+      </div>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var artistTabs = document.querySelectorAll('.artist-filter-tab');
+      var artistCards = document.querySelectorAll('.artist-card');
+      var productCards = document.querySelectorAll('.product-card');
+      var selectButtons = document.querySelectorAll('[data-select-artist]');
+      var activeLabel = document.getElementById('artist-active-label');
+      var cartBadge = document.getElementById('cart-count-badge');
+      var addButtons = document.querySelectorAll('.add-to-bag-btn');
+      var searchToggle = document.getElementById('search-toggle-btn');
+      var searchDrawer = document.getElementById('search-bar-drawer');
+      var searchClose = document.getElementById('search-close-btn');
+      var searchInput = document.getElementById('store-search-input');
+      var artistWrapper = document.getElementById('artist-dropdown-wrapper');
+      var artistBtn = document.getElementById('artist-dropdown-btn');
+      var artistMenu = document.getElementById('artist-dropdown-menu');
+      var artistItems = document.querySelectorAll('.artist-menu-item');
+      var bagCount = 0;
+
+      function filterByArtist(artist) {
+        artistTabs.forEach(function (tab) {
+          var isMatch = tab.getAttribute('data-artist-tab') === artist;
+          tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          tab.setAttribute('tabindex', isMatch ? '0' : '-1');
+          if (isMatch) {
+            tab.classList.remove('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
+            tab.classList.add('bg-primary', 'text-on-primary');
+          } else {
+            tab.classList.remove('bg-primary', 'text-on-primary');
+            tab.classList.add('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
+          }
+        });
+
+        artistCards.forEach(function (card) {
+          card.hidden = artist !== 'all' && card.getAttribute('data-artist') !== artist;
+        });
+
+        var visibleCount = 0;
+        productCards.forEach(function (card) {
+          var show = artist === 'all' || card.getAttribute('data-artist') === artist;
+          card.hidden = !show;
+          if (show) visibleCount += 1;
+        });
+
+        if (activeLabel) {
+          activeLabel.textContent = artist === 'all'
+            ? 'SHOWING: ALL ARTISTS (' + visibleCount + ')'
+            : 'SHOWING: ' + artist.toUpperCase() + ' (' + visibleCount + ')';
+        }
+      }
+
+      function closeArtistMenu() {
+        if (artistMenu && artistBtn) {
+          artistMenu.hidden = true;
+          artistBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (artistBtn && artistMenu) {
+        artistBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var isHidden = artistMenu.hidden;
+          artistMenu.hidden = !isHidden;
+          artistBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (artistWrapper && !artistWrapper.contains(e.target)) {
+            closeArtistMenu();
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeArtistMenu();
+        });
+      }
+
+      artistItems.forEach(function (item) {
+        item.addEventListener('click', function () {
+          filterByArtist(item.getAttribute('data-artist-filter'));
+          closeArtistMenu();
+        });
+      });
+
+      artistTabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          filterByArtist(tab.getAttribute('data-artist-tab'));
+        });
+      });
+
+      selectButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          filterByArtist(btn.getAttribute('data-select-artist'));
+          var section = document.getElementById('artist-garments');
+          if (section) section.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+
+      if (searchToggle && searchDrawer) {
+        searchToggle.addEventListener('click', function () {
+          var isHidden = searchDrawer.hidden;
+          searchDrawer.hidden = !isHidden;
+          searchToggle.setAttribute('aria-expanded', String(isHidden));
+          if (isHidden && searchInput) searchInput.focus();
+        });
+      }
+
+      if (searchClose && searchDrawer && searchToggle) {
+        searchClose.addEventListener('click', function () {
+          searchDrawer.hidden = true;
+          searchToggle.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          var q = searchInput.value.trim().toLowerCase();
+          productCards.forEach(function (card) {
+            var text = card.textContent.toLowerCase();
+            card.hidden = q.length > 0 && text.indexOf(q) === -1;
+          });
+        });
+      }
+      // Mobile hamburger menu
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      function setMobileMenu(open) {
+        if (!mobileBtn || !mobileMenu) return;
+        mobileMenu.hidden = !open;
+        mobileBtn.setAttribute('aria-expanded', String(open));
+        mobileBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        var icon = mobileBtn.querySelector('[data-menu-icon]');
+        if (icon) icon.textContent = open ? 'close' : 'menu';
+      }
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          setMobileMenu(mobileMenu.hidden);
+        });
+        mobileMenu.addEventListener('click', function (e) {
+          if (e.target.closest('a')) setMobileMenu(false);
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.hidden) {
+            setMobileMenu(false);
+            mobileBtn.focus();
+          }
+        });
+        window.addEventListener('resize', function () {
+          if (window.innerWidth >= 768 && !mobileMenu.hidden) setMobileMenu(false);
+        });
+      }
+
+    })();
+  </script>
+
+
+</body></html>

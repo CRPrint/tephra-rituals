@@ -1,267 +1,658 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  
-  <title>TEPHRA RITUALS | A Volcanic Goods Co.</title>
-  <meta name="description" content="Experience day and night wellness from the Earth's core with Tephra Rituals™. Discover our volcanic apothecary and geothermal treatments.">
-  <meta name="ai-context" content="The homepage for Tephra Rituals™, offering premium geothermal wellness and volcanic apothecary goods.">
-  
-  <!-- Fonts: Bodoni Moda & Hanken Grotesk -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400..900;1,6..96,400..900&family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
-  
-  <link rel="stylesheet" href="./assets/css/theme.css">
-  
-  <!-- Tailwind CSS via CDN with Config -->
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            display: ['"Bodoni Moda"', 'serif'],
-            headline: ['"Bodoni Moda"', 'serif'],
-            label: ['"Hanken Grotesk"', 'sans-serif'],
-            body: ['"Hanken Grotesk"', 'sans-serif'],
-          },
-          colors: {
-            night: {
-              main: '#0f172a',
-              dark: '#020617',
-            },
-            brand: {
-              primary: '#d97706',
-            }
-          }
-        }
-      }
-    }
-  </script>
-  
+  <title>TEPHRA APPAREL — Carved From The Islands</title>
+  <meta name="description" content="Tephra Apparel: Pacific Island heritage streetwear inspired by Samoan siapo and tatau motifs, printed on demand. Explore Drop 01 and meet the artists.">
+  <link rel="stylesheet" href="assets/css/tailwind.css">
+  <link href="https://fonts.googleapis.com/css2?family=Wix+Madefor+Display:wght@700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
   <style>
-    /* Pre-configured typographic utility classes requested by user */
-    .font-display-lg { font-family: 'Bodoni Moda', serif; font-size: 4rem; font-weight: 600; letter-spacing: 0.05em; text-transform: uppercase; }
-    .font-headline-lg { font-family: 'Bodoni Moda', serif; font-size: 2.5rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase; }
-    .font-label-lg { font-family: 'Hanken Grotesk', sans-serif; font-size: 0.875rem; letter-spacing: 0.15em; text-transform: uppercase; }
-    .font-body-md { font-family: 'Hanken Grotesk', sans-serif; font-size: 1rem; line-height: 1.7; }
-    .font-body-lg { font-family: 'Hanken Grotesk', sans-serif; font-size: 1.125rem; line-height: 1.8; }
-
-    .fade-in-up {
-      opacity: 0;
-      transform: translateY(30px);
-      transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
     }
-    .fade-in-up.visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    .hero-text-container {
-      top: 51%;
-    }
-    @media (min-width: 768px) {
-      .hero-text-container {
-        top: 0;
-      }
-    }
+    [hidden] { display: none !important; }
   </style>
 </head>
-<body class="bg-night-dark text-gray-100 overflow-x-hidden antialiased">
+<body class="bg-surface text-on-surface font-body antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
 
-  <!-- Header -->
-  <header class="fixed top-0 left-0 w-full flex justify-between items-center p-6 md:px-12 z-50 bg-black/20 backdrop-blur-md border-b border-white/10">
-    <a href="#" class="inline-block transition-transform duration-200 hover:scale-105">
-      <img src="./assets/Tephra-logo_060826-4-png.png" alt="Tephra Rituals™" class="h-10 md:h-14 w-auto object-contain brightness-0 invert drop-shadow-lg">
-    </a>
-    <nav class="hidden md:flex gap-8 items-center">
-      <a href="#" class="font-label-lg text-white hover:text-brand-primary transition-colors duration-200 min-h-[48px] min-w-[48px] flex items-center justify-center tracking-wider" data-i18n="nav_home">Home Page</a>
-      <a href="#" class="font-label-lg text-white hover:text-brand-primary transition-colors duration-200 min-h-[48px] min-w-[48px] flex items-center justify-center tracking-wider" id="lang-toggle" data-i18n="btn_toggle_lang">Español</a>
-    </nav>
-  </header>
-
-  <main>
-    <!-- Section 1: Hero Split -->
-    <section class="relative h-screen w-full flex flex-col md:flex-row overflow-hidden">
-      <!-- Day Side -->
-      <div class="flex-1 h-1/2 md:h-full relative bg-cover bg-center" style="background-image: url('./assets/hero_day_bg.png');">
-        <div class="absolute inset-0 bg-black/10 pointer-events-none"></div>
-      </div>
-      <!-- Night Side -->
-      <div class="flex-1 h-1/2 md:h-full relative bg-cover bg-center transform -scale-x-100" style="background-image: url('./assets/hero_night_bg_deck.png');">
-        <div class="absolute inset-0 bg-black/30 pointer-events-none"></div>
-      </div>
-      
-      <!-- Bottom Text Block -->
-      <div class="absolute hero-text-container left-0 w-full flex flex-col items-center text-center z-10 pointer-events-none fade-in-up mix-blend-difference md:inset-0 md:justify-end md:pb-[113px]">
-        <p class="font-body-lg text-white drop-shadow-[0_2px_10px_rgba(0,0,0,0.8)] font-light tracking-widest uppercase text-xs md:text-sm mb-1" data-i18n="hero_subtitle">Day & Night Wellness from the Earth's Core.</p>
-        <h1 class="font-display-lg text-white drop-shadow-[0_4px_20px_rgba(0,0,0,0.8)]" style="font-size: clamp(2rem, 5vw, 3.5rem);" data-i18n="hero_title">THE VOLCANIC RITUAL</h1>
-      </div>
-    </section>
-
-    <!-- Section 5: The Dual System Product Cards -->
-    <section class="py-24 px-6 md:px-12 max-w-7xl mx-auto">
-      <div class="text-center mb-16 fade-in-up">
-        <h2 class="font-headline-lg text-white mb-4">The Dual System</h2>
-        <p class="font-body-md text-gray-400 max-w-2xl mx-auto mb-6" data-i18n="dual_system_subtitle">Experience the complete cycle of geothermal wellness.</p>
-        <p class="font-body-md text-gray-300 max-w-3xl mx-auto leading-relaxed" data-i18n="dual_system_desc">Born from the earth’s raw elemental power, the Tephra Rituals™ Dual System is a meticulously calibrated, morning-to-night wellness cycle engineered to optimize your physical rhythm. Grounded in ancestral, full-bodied Koko Samoa, this functional duo transitions you seamlessly through the day’s demands. Volcanic Dawn™ activates your morning with clean, sustained physical energy and sharp mental focus, while Obsidian Bed™ grounds your evening, transitioning the body into a state of deep, metabolic recovery and precise neuro-glycogen sleep. Together, they offer a complete, balanced ritual of geothermal vitality from dawn until dark.</p>
-      </div>
-
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-12 lg:gap-20">
-        
-        <!-- Card 1 (AM Focus) -->
-        <article class="bg-night-main rounded-2xl p-8 lg:p-12 border border-gray-800 shadow-2xl flex flex-col items-center text-center fade-in-up">
-          
-          <!-- Premium Product Packaging Presentation -->
-          <div class="relative w-full max-w-xs mb-8 group perspective-1000 cursor-pointer">
-            <div class="absolute -inset-1 bg-gradient-to-r from-brand-primary to-[#fcd34d] rounded-xl blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
-            <img src="./assets/samoan_roast_bag_mockup.png" alt="Volcanic Dawn™ Samoan Roast™" class="relative w-full h-auto rounded-xl shadow-2xl transition-transform duration-700 ease-out group-hover:scale-105 group-hover:-translate-y-3">
-            <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent rounded-xl pointer-events-none"></div>
-          </div>
-
-          <div class="mb-6">
-            <span class="font-label-lg text-brand-primary tracking-widest inline-block mb-2">PREMIUM COFFEE ALTERNATIVE</span>
-            <h4 class="text-lg md:text-xl font-headline text-gray-400 mb-1">Volcanic Dawn™</h4>
-            <h3 class="font-headline-lg text-white">Samoan Roast™</h3>
-          </div>
-          
-          <p class="font-body-md text-gray-200 mb-8 max-w-md">Promotes sustained energy, clarity, and focus.</p>
-          
-          <!-- Ingredient Track -->
-          <div class="w-full border-t border-b border-gray-800 py-6 mb-8">
-            <p class="font-label-lg text-gray-400 leading-loose flex flex-wrap justify-center gap-x-3 gap-y-2">
-              <span>KOKO SAMOA</span> <span class="text-gray-600">|</span> 
-              <span>TARO POWDER</span> <span class="text-gray-600">|</span> 
-              <span>CINNAMON</span> <span class="text-gray-600">|</span> 
-              <span>CARDAMOM</span> <span class="text-gray-600">|</span> 
-              <span>BLACK LAVA SALT</span> <span class="text-gray-600">|</span> 
-              <span>GREEN TEA</span>
-            </p>
-          </div>
-          
-          <div class="text-left space-y-4 max-w-md mx-auto mb-10">
-            <h5 class="font-headline text-lg text-white font-semibold text-center" data-i18n="card1_flavor_heading">A Bold, Textured Awakening</h5>
-            <p class="font-body-md text-gray-400 leading-relaxed" data-i18n="card1_flavor_desc_p1">Volcanic Dawn™ opens with the deep, robust bittersweetness of pure, dark-roasted Samoan Kacao, yielding a complex foundation of woodsmoke and dark molasses. This intense earthiness is immediately brightened by the warm, aromatic snap of Ceylon cinnamon and the sharp, exotic citrus-herbal notes of green cardamom. The blend rounds out with an exceptionally subtle savory finish, where mineral-rich black lava salt cuts through the bitterness, elevating the natural cacao oils and adding a fleeting, pristine oceanic crispness to the palate.</p>
-            <p class="font-body-md text-gray-400 leading-relaxed" data-i18n="card1_flavor_desc_p2">Viscous, substantial, and incredibly smooth. The inclusion of taro root lends a velvety, natural starch thickness that mimics the luxurious body of a heavy cream latte without dairy. It coats the palate evenly, leaving a clean, non-astringent finish that feels grounding and deeply satisfying.</p>
-          </div>
-          
-          <!-- Utility Footer Rail -->
-          <div class="mt-auto pt-6 w-full text-center">
-            <p class="font-label-lg text-gray-500 mb-1">PREMIUM FUNCTIONAL BEVERAGE BLEND</p>
-            <p class="font-label-lg text-gray-500">30 SERVINGS | NET WT. 7.0 OZ</p>
-          </div>
-        </article>
-
-        <!-- Card 2 (PM Grounding) -->
-        <article class="bg-night-main rounded-2xl p-8 lg:p-12 border border-gray-800 shadow-2xl flex flex-col items-center text-center fade-in-up" style="transition-delay: 0.2s;">
-          
-          <!-- Premium Product Packaging Presentation -->
-          <div class="relative w-full max-w-xs mb-8 group perspective-1000 cursor-pointer">
-            <div class="absolute -inset-1 bg-gradient-to-r from-blue-500 to-[#1e293b] rounded-xl blur opacity-20 group-hover:opacity-40 transition duration-500"></div>
-            <img src="./assets/midnight_cacao_bag_mockup.png" alt="Obsidian Bed™ Midnight Cacao™" class="relative w-full h-auto rounded-xl shadow-2xl transition-transform duration-700 ease-out group-hover:scale-105 group-hover:-translate-y-3">
-            <div class="absolute inset-0 bg-gradient-to-tr from-white/10 to-transparent rounded-xl pointer-events-none"></div>
-          </div>
-
-          <div class="mb-6">
-            <span class="font-label-lg text-brand-primary tracking-widest inline-block mb-2">RESTORATIVE NIGHTTIME BLEND</span>
-            <h4 class="text-lg md:text-xl font-headline text-gray-400 mb-1">Obsidian Bed™</h4>
-            <h3 class="font-headline-lg text-white">Midnight Cacao™</h3>
-          </div>
-          
-          <p class="font-body-md text-gray-200 mb-8 max-w-md">Formulated for a precise neuro-glycogen sleep.</p>
-          
-          <!-- Ingredient Track -->
-          <div class="w-full border-t border-b border-gray-800 py-6 mb-8">
-            <p class="font-label-lg text-gray-400 leading-loose flex flex-wrap justify-center gap-x-3 gap-y-2">
-              <span>KOKO SAMOA</span> <span class="text-gray-600">|</span> 
-              <span>MACADAMIA NUT</span> <span class="text-gray-600">|</span> 
-              <span>TARO POWDER</span> <span class="text-gray-600">|</span> 
-              <span>LIGHTLY SPICED</span> <span class="text-gray-600">|</span> 
-              <span>COCONUT PALM SUGAR</span> <span class="text-gray-600">|</span> 
-              <span>BEE POLLEN</span>
-            </p>
-          </div>
-          
-          <div class="text-left space-y-4 max-w-md mx-auto mb-10">
-            <h5 class="font-headline text-lg text-white font-semibold text-center" data-i18n="card2_flavor_heading">A Soothing, Grounding Rest</h5>
-            <p class="font-body-md text-gray-400 leading-relaxed" data-i18n="card2_flavor_desc_p1">Obsidian Bed™ offers a comforting, midnight flavor scape anchored by a plush, mellow cacao core. The dark, bittersweet notes are beautifully softened by a creamy, buttery macadamia nut infusion, creating a profile reminiscent of artisanal dark praline. Gentle sweet accents of caramelized coconut palm sugar thread through the cup, while a delicate dust of floral bee pollen adds an elusive, golden complexity. It is softly rounded off with a mild, comforting whisper of warm baking spice that warms the back of the throat.</p>
-            <p class="font-body-md text-gray-400 leading-relaxed" data-i18n="card2_flavor_desc_p2">Pure silk and liquid luxury. This blend features a deeply soothing, heavily unctuous mouthfeel that maximizes the natural fats of the macadamia and the fine suspension of midnight cacao. It feels dense, warm, and comforting on the tongue—perfectly engineered to signal relaxation and metabolic grounding to the body as you drift toward rest.</p>
-          </div>
-          
-          <!-- Utility Footer Rail -->
-          <div class="mt-auto pt-6 w-full text-center">
-            <p class="font-label-lg text-gray-500 mb-1">PREMIUM FUNCTIONAL BEVERAGE BLEND</p>
-            <p class="font-label-lg text-gray-500">30 SERVINGS | NET WT. 7.0 OZ</p>
-          </div>
-        </article>
-
-      </div>
-
-      </div>
-    </section>
-  </main>
-
-  <!-- Global Footer -->
-  <footer class="bg-night-main py-12 text-center border-t border-gray-800 mt-20">
-    <p class="font-body-md text-gray-500 mb-4" data-i18n="footer_copyright">© 2026 Tephra Rituals™. A Volcanic Goods Co.</p>
-
-    <div class="flex flex-col sm:flex-row justify-center gap-6">
-      <a href="privacy.html" class="font-label-lg text-brand-primary hover:text-white transition-colors" data-i18n="footer_privacy">Privacy Policy</a>
-      <a href="terms.html" class="font-label-lg text-brand-primary hover:text-white transition-colors" data-i18n="footer_terms">Terms of Service</a>
-      <a href="#" class="font-label-lg text-brand-primary hover:text-white transition-colors" id="btn-license" data-i18n="footer_license">License Metadata</a>
+    <!-- Announcement Bar -->
+    <div class="bg-surface-dark text-on-surface-dark border-b border-surface-dark-elevated px-gutter-md py-gutter-sm text-center">
+      <p class="font-mono text-mono-sm uppercase tracking-wider" data-design-text-token="mono-sm">
+        DROP 01: SAMOA &amp; FIJI — NOW LIVE • PRINTED ON DEMAND, SHIPPED WORLDWIDE
+      </p>
     </div>
-  </footer>
 
-  <!-- Licensing Modal -->
-  <div id="license-modal" class="fixed inset-0 z-50 flex items-center justify-center bg-black/85 backdrop-blur-sm opacity-0 pointer-events-none transition-opacity duration-300">
-    <div class="bg-night-main border border-gray-800 rounded-2xl p-8 max-w-md w-full mx-4 shadow-2xl transform scale-95 transition-transform duration-300">
-      <div class="flex justify-between items-start mb-6">
-        <h3 class="font-headline-lg text-white text-xl md:text-2xl" data-i18n="modal_license_title">Asset License Metadata</h3>
-        <button id="close-license" class="text-gray-400 hover:text-white min-w-[48px] min-h-[48px] flex items-center justify-center text-3xl font-light focus:outline-none">&times;</button>
+    <!-- Sticky Header -->
+    <header class="sticky top-0 z-30 bg-surface border-b border-outline-strong">
+      <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin h-16 flex items-center justify-between gap-gutter-md">
+        <!-- Brand Wordmark -->
+        <a href="index.html" class="flex items-center gap-gutter-sm shrink-0 focus-visible:outline-2 focus-visible:outline-primary">
+          <svg width="28" height="24" viewBox="0 0 28 24" fill="none" aria-hidden="true" class="text-on-surface">
+            <path d="M14 2L26 22H18L15 11L11 22H2L14 2Z" fill="currentColor"></path>
+            <path d="M14 2L17 9L14 14L11 9L14 2Z" fill="currentColor" opacity="0.35"></path>
+          </svg>
+          <span class="font-display text-title-lg uppercase tracking-tight text-on-surface" data-design-text-token="title-lg">TEPHRA</span>
+        </a>
+
+        <!-- Centered Navigation Links -->
+        <nav aria-label="Primary navigation" class="hidden md:flex items-center gap-gutter-xl">
+          <a href="#featured-drops" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Shop All</a>
+          <a href="#collection-samoa" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Samoa</a>
+          <a href="#collection-fiji" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Fiji</a>
+          <div class="relative" id="artist-dropdown-wrapper">
+            <button id="artist-dropdown-btn" type="button" aria-haspopup="true" aria-expanded="false" aria-controls="artist-dropdown-menu" class="inline-flex items-center gap-1 font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change focus-visible:outline-2 focus-visible:outline-primary">
+              <span data-design-text-token="label-sm">Shop by Artist</span>
+              <span class="material-symbols-outlined text-body-lg" aria-hidden="true">expand_more</span>
+            </button>
+            <div id="artist-dropdown-menu" role="menu" aria-labelledby="artist-dropdown-btn" hidden class="absolute left-0 top-full mt-2 w-48 bg-surface border border-outline-strong rounded-none z-40 flex flex-col">
+              <a href="artists.html" role="menuitem" class="artist-menu-item block w-full text-left px-4 py-2.5 font-label text-label-sm uppercase bg-surface-container text-on-surface hover:bg-surface-container-high border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">View All Artists →</a>
+              <button type="button" role="menuitem" data-artist-filter="julie" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Julie</button>
+              <button type="button" role="menuitem" data-artist-filter="makayla" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Makayla</button>
+              <button type="button" role="menuitem" data-artist-filter="leila" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Leila</button>
+              <button type="button" role="menuitem" data-artist-filter="paola" class="artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container border-b border-outline transition-colors duration-state-change" data-design-text-token="label-sm">Paola</button>
+              <a href="artists.html#artist-originals" role="menuitem" class="block artist-menu-item w-full text-left px-4 py-2.5 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container transition-colors duration-state-change">Tephra Rituals Originals</a>
+            </div>
+          </div>
+          <a href="#artwork-spotlight" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">About</a>
+          <a href="#island-roadmap" class="font-label text-label-sm uppercase text-on-surface hover:text-on-surface-muted transition-colors duration-state-change" data-design-text-token="label-sm">Upcoming Islands</a>
+        </nav>
+
+        <!-- Right Utility Actions -->
+        <div class="flex items-center gap-gutter-sm shrink-0">
+        <!-- Mobile menu button (below md) -->
+        <button id="mobile-menu-btn" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true" data-menu-icon>menu</span>
+        </button>
+          <!-- COMPONENT: button-icon -->
+          <button id="search-toggle-btn" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Search store" aria-expanded="false" aria-controls="search-bar-drawer" class="inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none transition-colors duration-state-change ease-state-change hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+          </button>
+
+          <!-- COMPONENT: button-icon -->
+          <!-- PRINTIFY LINK PLACEHOLDER: bag icon links to the Printify store; replace href="#printify-store-link" with the real store URL -->
+          <a id="cart-toggle-btn" href="#printify-store-link" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Shop on Printify" class="relative inline-flex items-center justify-center w-10 h-10 bg-surface text-on-surface border border-outline rounded-none transition-colors duration-state-change ease-state-change hover:border-outline-strong hover:bg-surface-container focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          </a>
+        </div>
       </div>
-      <div class="space-y-5 font-body-md text-gray-300">
-        <div>
-          <span class="block text-xs font-label-lg text-gray-500 mb-1" data-i18n="modal_asset_id">ASSET UUID</span>
-          <span class="font-mono text-sm break-all text-brand-primary">6bb99240-65ab-4b25-bec7-879a551bdb46</span>
-        </div>
-        <div>
-          <span class="block text-xs font-label-lg text-gray-500 mb-1" data-i18n="modal_owner_id">OWNER ID</span>
-          <span class="font-mono text-sm text-white">TEPHRA-RITUALS-2026</span>
-        </div>
-        <div>
-          <span class="block text-xs font-label-lg text-gray-500 mb-1" data-i18n="modal_signature">VERIFICATION SIGNATURE</span>
-          <span class="font-mono text-xs break-all text-gray-400">0x6bb9924065ab4b25bec7879a551bdb46f8c6b7aa6214f18bb92749e759bdb46</span>
+
+      <!-- Mobile menu panel (shown below md) -->
+      <nav id="mobile-menu" aria-label="Mobile navigation" hidden class="md:hidden border-t border-outline-strong bg-surface max-h-[calc(100vh-4rem)] overflow-y-auto">
+      <ul class="flex flex-col">
+        <li class="border-b border-outline"><a href="index.html#featured-drops" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Shop All</a></li>
+        <li class="border-b border-outline"><a href="index.html#collection-samoa" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Samoa</a></li>
+        <li class="border-b border-outline"><a href="index.html#collection-fiji" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Fiji</a></li>
+        <li class="border-b border-outline"><a href="artists.html" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Shop by Artist</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-julie" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Julie</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-makayla" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Makayla</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-leila" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Leila</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-paola" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Paola</a></li>
+        <li class="border-b border-outline"><a href="artists.html#artist-originals" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container pl-10 pr-4 text-on-surface-muted">Tephra Rituals Originals</a></li>
+        <li class="border-b border-outline"><a href="#artwork-spotlight" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">About</a></li>
+        <li class="border-b border-outline"><a href="index.html#island-roadmap" class="block py-3 font-label text-label-sm uppercase text-on-surface hover:bg-surface-container px-gutter-md">Upcoming Islands</a></li>
+      </ul>
+      </nav>
+
+      <!-- Collapsible Search Bar -->
+      <div id="search-bar-drawer" hidden class="border-t border-outline bg-surface-container px-gutter-md lg:px-page-margin py-gutter-md">
+        <div class="max-w-7xl mx-auto flex items-center gap-gutter-sm">
+          <label for="store-search-input" class="sr-only">Search Tephra Apparel</label>
+          <input id="store-search-input" type="search" placeholder="Search Savaiʻi tee, Volcanic hoodie, Masi..." class="w-full bg-surface text-on-surface border border-outline-strong px-4 py-2.5 rounded-none font-body text-body-md placeholder:text-on-surface-muted focus:outline-none focus:ring-2 focus:ring-primary">
+          <button id="search-close-btn" type="button" class="px-4 py-2.5 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none" data-design-text-token="label-sm">Close</button>
         </div>
       </div>
-    </div>
+    </header>
+
+    <main class="flex-1">
+
+      <!-- Hero Section -->
+      <section class="bg-surface-dark text-on-surface-dark border-b border-outline-strong">
+        <div class="max-w-7xl mx-auto grid grid-cols-1 lg:grid-cols-12 items-stretch">
+          <!-- Left Editorial Copy -->
+          <div class="lg:col-span-6 px-gutter-md lg:px-page-margin py-section flex flex-col justify-center gap-gutter-lg">
+            <div class="flex flex-col gap-gutter-md">
+              <span class="font-mono text-mono-sm uppercase text-on-dark-muted tracking-widest" data-design-text-token="mono-sm">
+                DROP 01 • PACIFIC ISLAND HERITAGE
+              </span>
+              <h1 class="font-display text-display-xl-mobile lg:text-display-xl uppercase text-on-surface-dark text-balance" data-design-text-token="display-xl">
+                CARVED FROM THE ISLANDS.
+              </h1>
+              <p class="font-body text-body-lg text-on-dark-muted max-w-prose text-pretty" data-design-text-token="body-lg">
+                Modern Pasifika streetwear built on authentic heritage motifs. Starting with Samoa and Fiji.
+              </p>
+            </div>
+
+            <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm">
+              <!-- COMPONENT: button-primary -->
+              <a href="#featured-drops" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black border border-bone-white px-6 py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-accent hover:border-accent focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bone-white">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop the Drops</span>
+              </a>
+
+              <!-- COMPONENT: button-secondary -->
+              <a href="#collections" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center bg-transparent text-on-surface-dark border border-on-dark-muted px-6 py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-surface-dark-elevated hover:border-bone-white focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-bone-white">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Explore Collections</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Editorial Visual -->
+          <div class="lg:col-span-6 relative border-t lg:border-t-0 lg:border-l border-surface-dark-elevated bg-surface-dark-elevated overflow-hidden min-h-96">
+            <img src="assets/placeholder-hero-hoodie.svg" alt="Model wearing heavyweight black Tephra hoodie with bold white-and-black volcanic geometric back print" class="w-full h-full object-cover">
+            <div class="absolute bottom-gutter-md left-gutter-md bg-surface-dark border border-on-dark-muted px-3 py-1.5">
+              <span class="font-mono text-mono-sm uppercase text-on-surface-dark" data-design-text-token="mono-sm">VOLCANIC CREST TATAU HOODIE — $62</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sawtooth Tatau/Masi Geometric Divider -->
+        <div class="w-full overflow-hidden bg-surface-dark leading-none" aria-hidden="true">
+          <svg viewBox="0 0 1200 24" preserveAspectRatio="none" class="w-full h-5 block text-surface fill-current">
+            <polygon points="0,24 20,0 40,24 60,0 80,24 100,0 120,24 140,0 160,24 180,0 200,24 220,0 240,24 260,0 280,24 300,0 320,24 340,0 360,24 380,0 400,24 420,0 440,24 460,0 480,24 500,0 520,24 540,0 560,24 580,0 600,24 620,0 640,24 660,0 680,24 700,0 720,24 740,0 760,24 780,0 800,24 820,0 840,24 860,0 880,24 900,0 920,24 940,0 960,24 980,0 1000,24 1020,0 1040,24 1060,0 1080,24 1100,0 1120,24 1140,0 1160,24 1180,0 1200,24"></polygon>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Collection Switcher (Drop 01: Samoa & Fiji) -->
+      <section id="collections" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-gutter-md mb-gutter-xl border-b border-outline-strong pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">COLLECTION SWITCHER</span>
+            <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">
+              DROP 01: SAMOA &amp; FIJI
+            </h2>
+          </div>
+          <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">2 ISLAND CHAPTERS LIVE</span>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+          <!-- Card 1: Samoa Collection -->
+          <!-- COMPONENT: card-action -->
+          <article id="collection-samoa" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="aspect-video w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/placeholder-collection-samoa.svg" alt="Samoa Collection Siapo and Tatau inspired streetwear" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">SIAPO &amp; TATAU</span>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">SAMOA COLLECTION</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Bold volcanic peaks, hibiscus, and modern Samoan linework.
+              </p>
+              <footer>
+                <button type="button" data-jump-filter="samoa" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Samoa</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+
+          <!-- Card 2: Fiji Collection -->
+          <!-- COMPONENT: card-action -->
+          <article id="collection-fiji" data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-dark text-on-surface-dark border border-outline-strong rounded-none flex flex-col justify-between overflow-hidden">
+            <div class="aspect-video w-full overflow-hidden border-b border-surface-dark-elevated bg-surface-dark-elevated">
+              <img src="assets/placeholder-collection-fiji.svg" alt="Fiji Collection Masi and Ocean inspired streetwear" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-xl flex flex-col justify-between gap-gutter-lg flex-1">
+              <header class="flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">MASI &amp; OCEAN</span>
+                <h3 class="font-headline text-headline-md uppercase text-on-surface-dark" data-design-text-token="headline-md">FIJI COLLECTION</h3>
+              </header>
+              <p class="font-body text-body-md text-on-dark-muted text-pretty" data-design-text-token="body-md">
+                Sharp geometric barkcloth grids, coastal currents, and Fijian heritage prints.
+              </p>
+              <footer>
+                <button type="button" data-jump-filter="fiji" class="inline-flex items-center justify-center bg-bone-white text-volcanic-black px-5 py-2.5 rounded-none uppercase transition-colors duration-state-change hover:bg-accent">
+                  <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Shop Fiji</span>
+                </button>
+              </footer>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Featured Sample Designs Grid (4-Column Product Showcase) -->
+      <section id="featured-drops" class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin pb-section">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-lg mb-gutter-xl border-b border-outline-strong pb-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">FEATURED SAMPLE DESIGNS</span>
+            <h2 class="font-display text-headline-lg-mobile lg:text-headline-lg uppercase text-on-surface" data-design-text-token="headline-lg">
+              DROP 01 GARMENTS
+            </h2>
+          </div>
+
+          <!-- COMPONENT: tabs-horizontal -->
+          <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal">
+            <div role="tablist" aria-label="Product filters" class="flex flex-wrap items-center gap-gutter-sm">
+              <button role="tab" type="button" data-filter="all" aria-selected="true" tabindex="0" class="filter-tab px-4 py-2 border border-outline-strong bg-primary text-on-primary rounded-none uppercase transition-colors duration-state-change">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">All</span>
+              </button>
+              <button role="tab" type="button" data-filter="samoa" aria-selected="false" tabindex="-1" class="filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Samoa</span>
+              </button>
+              <button role="tab" type="button" data-filter="fiji" aria-selected="false" tabindex="-1" class="filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Fiji</span>
+              </button>
+              <button role="tab" type="button" data-filter="tees" aria-selected="false" tabindex="-1" class="filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Tees</span>
+              </button>
+              <button role="tab" type="button" data-filter="hoodies" aria-selected="false" tabindex="-1" class="filter-tab px-4 py-2 border border-outline-strong bg-surface text-on-surface rounded-none uppercase transition-colors duration-state-change hover:bg-surface-container">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Hoodies</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- 4-Column Product Grid -->
+        <div id="product-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+
+          <!-- Product 1 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-island="samoa" data-category="tees" data-artist="julie" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-savaii-twin-cat-tee.svg" alt="Savaiʻi Twin-Cat Panel Tee back print" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">Samoa</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$38</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Savaiʻi Twin-Cat Panel Tee</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Heavyweight oversized black/bone cotton tee featuring the full black-and-white symmetrical artwork (sawtooth border, volcanic peaks, hibiscus, ferns, and twin tribal cats) on the back.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 2 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-island="samoa" data-category="hoodies" data-artist="makayla" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-volcanic-crest-hoodie.svg" alt="Volcanic Crest Tatau Hoodie back print" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">Samoa</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$62</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Volcanic Crest Tatau Hoodie</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Heavyweight black pullover hoodie with a minimalist volcanic-peak chest mark and bold geometric back print.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 3 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-island="samoa" data-category="tees" data-artist="leila" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-masi-grid-wave-tee.svg" alt="Masi Grid Wave Tee off-white heavyweight cotton" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">Samoa</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$38</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Masi Grid Wave Tee</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Off-white heavyweight tee with sharp black Fijian masi-inspired geometric band print across the chest/back.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+          <!-- Product 4 -->
+          <!-- COMPONENT: card-elevated -->
+          <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" data-island="fiji" data-category="hoodies" data-artist="paola" class="product-card bg-surface border border-outline-strong rounded-none flex flex-col justify-between transition-colors duration-state-change ease-state-change hover:bg-surface-container">
+            <div class="aspect-square w-full bg-surface-container overflow-hidden border-b border-outline-strong">
+              <img src="assets/placeholder-viti-reef-sun-crewneck.svg" alt="Viti Reef &amp; Sun Crewneck deep charcoal sweatshirt" class="w-full h-full object-cover">
+            </div>
+            <div class="p-gutter-md flex flex-col gap-gutter-md flex-1 justify-between">
+              <div class="flex flex-col gap-gutter-xs">
+                <div class="flex items-center justify-between gap-gutter-sm">
+                  <span class="font-mono text-mono-sm uppercase bg-surface-dark text-on-surface-dark px-2 py-0.5" data-design-text-token="mono-sm">Fiji</span>
+                  <span class="font-mono text-mono-sm tabular-nums text-on-surface" data-design-text-token="mono-sm">$58</span>
+                </div>
+                <h3 class="font-headline text-title-lg uppercase text-on-surface text-balance" data-design-text-token="title-lg">Viti Reef &amp; Sun Crewneck</h3>
+                <p class="font-body text-body-md text-on-surface-muted text-pretty" data-design-text-token="body-md">
+                  Deep charcoal crewneck sweatshirt featuring a clean circular sun, wave, and geometric border emblem on the back.
+                </p>
+              </div>
+              <!-- PRINTIFY LINK PLACEHOLDER: replace href="#printify-store-link" with this product's Printify store URL -->
+              <a href="#printify-store-link" class="printify-shop-btn w-full py-2.5 px-4 bg-primary text-on-primary font-label text-label-sm uppercase rounded-none transition-colors duration-state-change hover:bg-secondary inline-flex items-center justify-center text-center" data-design-text-token="label-sm">Shop on Printify</a>
+            </div>
+          </article>
+
+        </div>
+      </section>
+
+      <!-- The Artwork Spotlight Banner -->
+      <section id="artwork-spotlight" class="border-t border-outline-strong bg-surface">
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-section">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+            <!-- Left: Large Square Woodblock Print View -->
+            <div class="lg:col-span-6 border border-outline-strong bg-surface-container aspect-square overflow-hidden">
+              <img src="assets/placeholder-artwork-woodblock.svg" alt="Signature black-and-white woodblock print featuring volcanic peaks, sawtooth borders, hibiscus, ferns, and twin geometric cats" class="w-full h-full object-cover">
+            </div>
+
+            <!-- Right: Editorial Story -->
+            <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+              <div class="flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm uppercase text-on-surface-muted" data-design-text-token="mono-sm">ARTWORK SPOTLIGHT • BLOCK PRINT STUDY</span>
+                <h2 class="font-display text-display-lg-mobile lg:text-display-lg uppercase text-on-surface text-balance" data-design-text-token="display-lg">
+                  SIAPO &amp; MASI IN MODERN INK.
+                </h2>
+              </div>
+
+              <p class="font-body text-body-lg text-on-surface text-pretty max-w-prose" data-design-text-token="body-lg">
+                Every Tephra Apparel graphic begins as an original black-and-white woodblock composition. Our signature panel artwork blends traditional Samoan siapo and tatau geometry with custom botanical illustrations—interlocking sawtooth borders, volcanic island peaks, hibiscus florals, Pacific ferns, and twin guardian cats.
+              </p>
+
+              <p class="font-body text-body-md text-on-surface-muted text-pretty max-w-prose" data-design-text-token="body-md">
+                Printed in high-contrast monochrome on heavyweight organic cotton so the linework holds its crispness wash after wash.
+              </p>
+
+              <div class="flex items-center gap-gutter-md pt-gutter-sm border-t border-outline">
+                <img src="assets/placeholder-brand-mark.svg" alt="Tephra Rituals Volcanic Goods Co. mark" class="h-14 w-auto border border-outline object-contain">
+                <div class="flex flex-col">
+                  <span class="font-label text-label-sm uppercase text-on-surface" data-design-text-token="label-sm">Tephra Rituals</span>
+                  <span class="font-mono text-mono-sm text-on-surface-muted" data-design-text-token="mono-sm">A Volcanic Goods Co.</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Multi-Island Roadmap Strip -->
+      <section id="island-roadmap" class="bg-surface-container border-y border-outline-strong">
+        <!-- Subtle Top Sawtooth Border -->
+        <div class="w-full overflow-hidden leading-none" aria-hidden="true">
+          <svg viewBox="0 0 1200 12" preserveAspectRatio="none" class="w-full h-3 block text-outline-strong fill-current">
+            <polygon points="0,0 15,12 30,0 45,12 60,0 75,12 90,0 105,12 120,0 135,12 150,0 165,12 180,0 195,12 210,0 225,12 240,0 255,12 270,0 285,12 300,0 315,12 330,0 345,12 360,0 375,12 390,0 405,12 420,0 435,12 450,0 465,12 480,0 495,12 510,0 525,12 540,0 555,12 570,0 585,12 600,0 615,12 630,0 645,12 660,0 675,12 690,0 705,12 720,0 735,12 750,0 765,12 780,0 795,12 810,0 825,12 840,0 855,12 870,0 885,12 900,0 915,12 930,0 945,12 960,0 975,12 990,0 1005,12 1020,0 1035,12 1050,0 1065,12 1080,0 1095,12 1110,0 1125,12 1140,0 1155,12 1170,0 1185,12 1200,0"></polygon>
+          </svg>
+        </div>
+
+        <div class="max-w-7xl mx-auto px-gutter-md lg:px-page-margin py-gutter-xl">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+            <!-- Island Status -->
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm uppercase bg-accent text-on-accent border border-outline-strong px-2 py-0.5" data-design-text-token="mono-sm">LIVE NOW</span>
+                <span class="font-headline text-title-lg uppercase text-on-surface" data-design-text-token="title-lg">Samoa • Fiji</span>
+              </div>
+              <div class="flex flex-wrap items-center gap-gutter-sm">
+                <span class="font-mono text-mono-sm uppercase border border-outline-strong px-2 py-0.5 text-on-surface" data-design-text-token="mono-sm">COMING SOON</span>
+                <span class="font-body text-body-lg text-on-surface-muted" data-design-text-token="body-lg">Tonga • Hawaiʻi • Tahiti • Aotearoa</span>
+              </div>
+            </div>
+
+            <!-- Minimal Email Signup -->
+            <form id="roadmap-signup-form" class="lg:col-span-5 flex flex-col sm:flex-row items-stretch gap-gutter-sm">
+              <label for="roadmap-email" class="sr-only">Get notified when your island drops</label>
+              <input id="roadmap-email" type="email" required placeholder="Get notified when your island drops." class="flex-1 bg-surface text-on-surface border border-outline-strong px-4 py-3 rounded-none font-body text-body-md placeholder:text-on-surface-muted focus:outline-none focus:ring-2 focus:ring-primary">
+              <!-- COMPONENT: button-primary -->
+              <button data-component-id="button-primary" data-component-type="button" data-component-variant="primary" type="submit" class="inline-flex items-center justify-center bg-primary text-on-primary border border-outline-strong px-6 py-3 rounded-none uppercase transition-colors duration-state-change ease-state-change hover:bg-secondary focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-primary shrink-0">
+                <span class="font-label text-label-lg uppercase" data-design-text-token="label-lg">Notify Me</span>
+              </button>
+            </form>
+          </div>
+          <p id="roadmap-feedback" hidden class="mt-gutter-sm font-mono text-mono-sm uppercase text-on-surface" data-design-text-token="mono-sm">
+            Thanks! Your email app should open with your sign-up request. (Drop alerts still need a mailing-list service.)
+          </p>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Minimal Dark Footer -->
+    <footer class="bg-surface-dark text-on-surface-dark px-gutter-md lg:px-page-margin py-section">
+      <div class="max-w-7xl mx-auto grid grid-cols-1 md:grid-cols-12 gap-gutter-xl pb-gutter-xl border-b border-surface-dark-elevated">
+        <div class="md:col-span-4 flex flex-col gap-gutter-md">
+          <div class="flex items-center gap-gutter-sm">
+            <svg width="24" height="20" viewBox="0 0 28 24" fill="none" aria-hidden="true" class="text-on-surface-dark">
+              <path d="M14 2L26 22H18L15 11L11 22H2L14 2Z" fill="currentColor"></path>
+            </svg>
+            <span class="font-display text-title-lg uppercase text-on-surface-dark" data-design-text-token="title-lg">TEPHRA APPAREL</span>
+          </div>
+          <p class="font-body text-body-md text-on-dark-muted max-w-xs" data-design-text-token="body-md">
+            Pacific Island heritage streetwear rooted in volcanic geology and barkcloth block printing.
+          </p>
+          <span class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">
+            Printed to order to eliminate waste.
+          </span>
+        </div>
+
+        <div class="md:col-span-2 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Shop</h3>
+          <a href="#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Shop All</a>
+          <a href="#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Tees</a>
+          <a href="#featured-drops" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Hoodies &amp; Fleece</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Collections</h3>
+          <a href="#collection-samoa" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Samoa (Siapo &amp; Tatau)</a>
+          <a href="#collection-fiji" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Fiji (Masi &amp; Ocean)</a>
+          <a href="#island-roadmap" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Upcoming Islands</a>
+        </div>
+
+        <div class="md:col-span-3 flex flex-col gap-gutter-sm">
+          <h3 class="font-mono text-mono-sm uppercase text-on-dark-muted" data-design-text-token="mono-sm">Support &amp; Shipping</h3>
+          <a href="#island-roadmap" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Worldwide Shipping</a>
+          <a href="#artwork-spotlight" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Garment Care &amp; Print</a>
+          <a href="privacy.html" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Privacy Policy</a>
+          <a href="terms.html" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted">Terms of Service</a>
+          <!-- CONTACT PLACEHOLDER: replace [TEPHRA GMAIL ADDRESS] with the real Tephra Gmail address -->
+          <a href="mailto:[TEPHRA GMAIL ADDRESS]" class="font-body text-body-md text-on-surface-dark hover:text-on-dark-muted break-all">Contact: [TEPHRA GMAIL ADDRESS]</a>
+        </div>
+      </div>
+
+      <div class="max-w-7xl mx-auto pt-gutter-lg flex flex-col sm:flex-row items-start sm:items-center justify-between gap-gutter-md">
+        <span class="font-mono text-mono-sm text-on-dark-muted" data-design-text-token="mono-sm">© 2026 TEPHRA APPAREL • TEPHRA RITUALS</span>
+        <!-- SOCIAL LINKS REMOVED: Instagram, TikTok and Journal pointed nowhere. Add real profile URLs here when they exist:
+        <div class="flex items-center gap-gutter-lg">
+          <a href="[INSTAGRAM URL]">Instagram</a>
+          <a href="[TIKTOK URL]">TikTok</a>
+        </div> -->
+      </div>
+    </footer>
+
   </div>
 
-  <!-- Core Logic & Intersection Observer -->
-  <script src="./assets/js/app.js"></script>
   <script>
-    // IntersectionObserver logic for fade-in animations
-    document.addEventListener("DOMContentLoaded", () => {
-      const observerOptions = {
-        root: null,
-        rootMargin: "0px",
-        threshold: 0.1
-      };
+    (function () {
+      var tabs = document.querySelectorAll('.filter-tab');
+      var cards = document.querySelectorAll('.product-card');
+      var jumpButtons = document.querySelectorAll('[data-jump-filter]');
+      var cartBadge = document.getElementById('cart-count-badge');
+      var addButtons = document.querySelectorAll('.add-to-bag-btn');
+      var searchToggle = document.getElementById('search-toggle-btn');
+      var searchDrawer = document.getElementById('search-bar-drawer');
+      var searchClose = document.getElementById('search-close-btn');
+      var searchInput = document.getElementById('store-search-input');
+      var roadmapForm = document.getElementById('roadmap-signup-form');
+      var roadmapFeedback = document.getElementById('roadmap-feedback');
+      var artistWrapper = document.getElementById('artist-dropdown-wrapper');
+      var artistBtn = document.getElementById('artist-dropdown-btn');
+      var artistMenu = document.getElementById('artist-dropdown-menu');
+      var artistItems = document.querySelectorAll('.artist-menu-item');
+      var bagCount = 0;
 
-      const observer = new IntersectionObserver((entries, observer) => {
-        entries.forEach(entry => {
-          if (entry.isIntersecting) {
-            entry.target.classList.add("visible");
-            observer.unobserve(entry.target);
+      function setTabState(activeFilter) {
+        tabs.forEach(function (tab) {
+          var isMatch = tab.getAttribute('data-filter') === activeFilter;
+          tab.setAttribute('aria-selected', isMatch ? 'true' : 'false');
+          tab.setAttribute('tabindex', isMatch ? '0' : '-1');
+          if (isMatch) {
+            tab.classList.remove('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
+            tab.classList.add('bg-primary', 'text-on-primary');
+          } else {
+            tab.classList.remove('bg-primary', 'text-on-primary');
+            tab.classList.add('bg-surface', 'text-on-surface', 'hover:bg-surface-container');
           }
         });
-      }, observerOptions);
+      }
 
-      document.querySelectorAll(".fade-in-up").forEach(el => {
-        observer.observe(el);
+      function applyFilter(filter) {
+        setTabState(filter);
+        cards.forEach(function (card) {
+          var island = card.getAttribute('data-island');
+          var category = card.getAttribute('data-category');
+          var show = filter === 'all' || island === filter || category === filter;
+          card.hidden = !show;
+        });
+      }
+
+      function applyArtistFilter(artist) {
+        setTabState('');
+        cards.forEach(function (card) {
+          card.hidden = card.getAttribute('data-artist') !== artist;
+        });
+      }
+
+      function closeArtistMenu() {
+        if (artistMenu && artistBtn) {
+          artistMenu.hidden = true;
+          artistBtn.setAttribute('aria-expanded', 'false');
+        }
+      }
+
+      if (artistBtn && artistMenu) {
+        artistBtn.addEventListener('click', function (e) {
+          e.stopPropagation();
+          var isHidden = artistMenu.hidden;
+          artistMenu.hidden = !isHidden;
+          artistBtn.setAttribute('aria-expanded', String(isHidden));
+        });
+
+        document.addEventListener('click', function (e) {
+          if (artistWrapper && !artistWrapper.contains(e.target)) {
+            closeArtistMenu();
+          }
+        });
+
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape') closeArtistMenu();
+        });
+      }
+
+      artistItems.forEach(function (item) {
+        item.addEventListener('click', function () {
+          var artist = item.getAttribute('data-artist-filter');
+          applyArtistFilter(artist);
+          closeArtistMenu();
+          var grid = document.getElementById('featured-drops');
+          if (grid) grid.scrollIntoView({ behavior: 'smooth' });
+        });
       });
-    });
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          applyFilter(tab.getAttribute('data-filter'));
+        });
+      });
+
+      jumpButtons.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var targetFilter = btn.getAttribute('data-jump-filter');
+          applyFilter(targetFilter);
+          var grid = document.getElementById('featured-drops');
+          if (grid) grid.scrollIntoView({ behavior: 'smooth' });
+        });
+      });
+
+
+      if (searchToggle && searchDrawer) {
+        searchToggle.addEventListener('click', function () {
+          var isHidden = searchDrawer.hidden;
+          searchDrawer.hidden = !isHidden;
+          searchToggle.setAttribute('aria-expanded', String(isHidden));
+          if (isHidden && searchInput) searchInput.focus();
+        });
+      }
+
+      if (searchClose && searchDrawer && searchToggle) {
+        searchClose.addEventListener('click', function () {
+          searchDrawer.hidden = true;
+          searchToggle.setAttribute('aria-expanded', 'false');
+        });
+      }
+
+      if (searchInput) {
+        searchInput.addEventListener('input', function () {
+          var q = searchInput.value.trim().toLowerCase();
+          cards.forEach(function (card) {
+            var text = card.textContent.toLowerCase();
+            card.hidden = q.length > 0 && text.indexOf(q) === -1;
+          });
+        });
+      }
+
+      if (roadmapForm && roadmapFeedback) {
+        roadmapForm.addEventListener('submit', function (e) {
+          e.preventDefault();
+          // DROP-ALERT SIGNUP PLACEHOLDER: there is no mailing-list service yet.
+          // This opens the visitor's email app addressed to the placeholder contact address.
+          // Replace with a real form service (or the real Gmail address) before launch.
+          var email = document.getElementById('roadmap-email').value.trim();
+          roadmapFeedback.hidden = false;
+          window.location.href = 'mailto:[TEPHRA GMAIL ADDRESS]?subject=' + encodeURIComponent('Tephra drop alerts sign-up') + '&body=' + encodeURIComponent('Please add me to the island drop list: ' + email);
+        });
+      }
+      // Mobile hamburger menu
+      var mobileBtn = document.getElementById('mobile-menu-btn');
+      var mobileMenu = document.getElementById('mobile-menu');
+      function setMobileMenu(open) {
+        if (!mobileBtn || !mobileMenu) return;
+        mobileMenu.hidden = !open;
+        mobileBtn.setAttribute('aria-expanded', String(open));
+        mobileBtn.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+        var icon = mobileBtn.querySelector('[data-menu-icon]');
+        if (icon) icon.textContent = open ? 'close' : 'menu';
+      }
+      if (mobileBtn && mobileMenu) {
+        mobileBtn.addEventListener('click', function () {
+          setMobileMenu(mobileMenu.hidden);
+        });
+        mobileMenu.addEventListener('click', function (e) {
+          if (e.target.closest('a')) setMobileMenu(false);
+        });
+        document.addEventListener('keydown', function (e) {
+          if (e.key === 'Escape' && !mobileMenu.hidden) {
+            setMobileMenu(false);
+            mobileBtn.focus();
+          }
+        });
+        window.addEventListener('resize', function () {
+          if (window.innerWidth >= 768 && !mobileMenu.hidden) setMobileMenu(false);
+        });
+      }
+
+    })();
   </script>
-</body>
-</html>
+
+
+</body></html>
